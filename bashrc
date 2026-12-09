@@ -1,2 +1,4 @@
 EDITOR=vim
 VISUAL=vim
+
+export TILT_DISABLE_ANALYTICS=true
